@@ -1,128 +1,105 @@
-# 📩 Spam SMS Classification & Risk Detection System
+# Spam Detection AI
 
-## 👤 Author  
-**Tobi Joshua Samuel**
+A clean, explainable machine learning project for classifying SMS messages as **Spam** or **Ham** using NLP and a Streamlit web app.
 
----
+## Overview
 
-## 🚀 Project Overview  
-This project is a production-ready machine learning application that classifies SMS messages as either:
+This project combines text preprocessing, TF-IDF feature extraction, and Logistic Regression to build an interactive spam detection system. It supports real-time prediction, batch CSV upload, adjustable thresholds, and basic model explainability.
 
-- **Ham** — legitimate messages  
-- **Spam** — unsolicited or potentially harmful messages  
+## Features
 
-It combines Natural Language Processing (NLP) with a machine learning classification pipeline and is deployed via an interactive Streamlit web application.
+- Real-time SMS classification
+- Adjustable spam threshold
+- Confidence score display
+- Example message quick actions
+- Prediction history
+- CSV batch prediction
+- Automatic text column detection for uploads
+- Downloadable prediction results
+- Model evaluation metrics
+- Simple token-level explainability
 
-Beyond basic classification, the system includes model explainability, batch processing, adjustable thresholds, and user interaction tools, making it closer to a real-world ML product.
+## Project Structure
 
----
-
-## 🧠 Key Features  
-
-### 🔍 Core ML Capabilities
-- End-to-end ML pipeline (data → preprocessing → model → deployment)
-- Text preprocessing and normalization
-- Feature extraction using TF-IDF (unigrams + bigrams)
-- Classification using Logistic Regression
-- Cross-validation for robust evaluation
-- Saved model artifacts for reuse
-
-### 🎛️ Interactive Streamlit App
-- Real-time spam/ham prediction  
-- Adjustable spam threshold slider  
-- Confidence score visualization  
-- Example message quick-load buttons  
-- Prediction history tracking  
-- Downloadable prediction results  
-
-### 📂 Batch Processing
-- Upload CSV files for bulk classification  
-- Automatic detection of text column  
-- Export predictions as CSV  
-
-### 🧾 Explainability
-- Displays word-level contributions to predictions  
-- Shows top tokens influencing spam vs ham  
-
-### 📊 Model Insights
-- Accuracy, Precision, Recall, F1-score  
-- Confusion matrix  
-- Cross-validation performance  
-
----
-
-## 📁 Project Structure  
-
+```text
 Spam_Detection_AI/
-│
+├── app.py
 ├── spam_classifier.py
 ├── text_cleaning.py
-├── app.py
-├── metrics.json
 ├── spam.csv
+├── metrics.json
 ├── spam_model.pkl
 ├── tfidf_vectorizer.pkl
 ├── requirements.txt
 └── README.md
+```
 
----
+## How It Works
 
-## ⚙️ Technical Approach  
+1. Load and clean SMS text data
+2. Convert text into numerical features using TF-IDF
+3. Train a Logistic Regression model
+4. Evaluate the model on test data
+5. Save the trained model and vectorizer
+6. Use Streamlit to make predictions through a web interface
 
-1. Data Loading  
-2. Text Cleaning  
-3. TF-IDF Feature Engineering  
-4. Train/Test Split (80/20)  
-5. Logistic Regression Training  
-6. Cross-validation  
-7. Evaluation  
-8. Deployment via Streamlit  
+## Model Performance
 
----
-
-## 📊 Model Performance  
-
-- Accuracy: 96.6%  
-- Precision: 99.1%  
-- Recall: 75.2%  
-- F1-Score: 85.5%  
+- Accuracy: 96.6%
+- Precision: 99.1%
+- Recall: 75.2%
+- F1-Score: 85.5%
 
 Confusion Matrix:
+
+```text
 [[965   1]
  [ 37 112]]
+```
 
----
+## Tech Stack
 
-## 🖥️ Application Features  
+- Python
+- Pandas
+- NumPy
+- Scikit-learn
+- Streamlit
 
-- Real-time predictions  
-- Threshold tuning  
-- Batch CSV upload  
-- Prediction history  
-- Explainability  
+## Installation
 
----
+```bash
+git clone git@github.com:Tobi-joshua/Spam-Detection-AI.git
+cd Spam-Detection-AI
+pip install -r requirements.txt
+```
 
-## 🛠️ Tech Stack  
+## Usage
 
-Python, Pandas, NumPy, Scikit-learn, Streamlit  
+Train the model:
 
----
+```bash
+python spam_classifier.py
+```
 
-## ▶️ Getting Started  
+Run the Streamlit app:
 
-pip install -r requirements.txt  
-python spam_classifier.py  
-streamlit run app.py  
+```bash
+streamlit run app.py
+```
 
----
+## Example Workflow
 
-## 📌 Final Notes  
+- Enter a single SMS message and get an instant prediction
+- Upload a CSV file for bulk classification
+- Adjust the spam threshold based on your preferred sensitivity
+- Review confidence scores and prediction history
 
-This project demonstrates how a simple ML pipeline can evolve into an interactive, explainable application suitable for real-world use.
+## Notes
 
----
+- The model is best used as a lightweight spam filtering tool.
+- Performance may vary depending on the type of messages being analyzed.
+- For the best results, keep the input text short and SMS-like.
 
-## ⭐ Author  
+## Author
 
-Tobi Joshua Samuel
+**Tobi Joshua Samuel**
