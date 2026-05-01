@@ -6,6 +6,10 @@ A clean, explainable machine learning project for classifying SMS messages as **
 
 This project combines text preprocessing, TF-IDF feature extraction, and Logistic Regression to build an interactive spam detection system. It supports real-time prediction, batch CSV upload, adjustable thresholds, and basic model explainability.
 
+![alt text](image.png)
+
+![alt text](image-1.png)
+
 ## Features
 
 - Real-time SMS classification
