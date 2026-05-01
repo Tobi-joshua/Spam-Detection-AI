@@ -1,0 +1,65 @@
+{
+  "model": "Logistic Regression",
+  "vectorizer": "TF-IDF",
+  "accuracy": 0.966,
+  "precision": 0.9912,
+  "recall": 0.7517,
+  "f1_score": 0.855,
+  "confusion_matrix": [
+    [
+      965,
+      1
+    ],
+    [
+      37,
+      112
+    ]
+  ],
+  "cross_validation": {
+    "mean_f1": 0.85,
+    "std_f1": 0.02,
+    "fold_scores": [
+      0.84,
+      0.86,
+      0.87,
+      0.83,
+      0.85
+    ]
+  },
+  "top_spam_tokens": [
+    {
+      "token": "free",
+      "score": 1.24
+    },
+    {
+      "token": "win",
+      "score": 1.12
+    },
+    {
+      "token": "urgent",
+      "score": 1.08
+    },
+    {
+      "token": "claim",
+      "score": 1.03
+    }
+  ],
+  "top_ham_tokens": [
+    {
+      "token": "meeting",
+      "score": -0.92
+    },
+    {
+      "token": "thanks",
+      "score": -0.88
+    },
+    {
+      "token": "tomorrow",
+      "score": -0.84
+    },
+    {
+      "token": "please",
+      "score": -0.79
+    }
+  ]
+}
